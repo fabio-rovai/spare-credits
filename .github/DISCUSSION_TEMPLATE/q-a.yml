@@ -1,0 +1,35 @@
+title: ""
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Post a problem you want solved. Big or small, old or new, all welcome.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem is it?
+      options:
+        - Big problem
+        - Claim to test
+        - Old problem
+        - Stuck
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried so far?
+  - type: textarea
+    id: data
+    attributes:
+      label: Where is the data or the source material?
+  - type: textarea
+    id: progress
+    attributes:
+      label: What would count as progress?
